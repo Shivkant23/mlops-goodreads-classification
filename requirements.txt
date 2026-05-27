@@ -1,0 +1,19 @@
+# Core Machine Learning & Deep Learning Frameworks
+torch>=2.0.0
+torchvision
+
+# Hugging Face Ecosystem for Models and Datasets
+transformers>=4.30.0
+datasets>=2.12.0
+huggingface_hub>=0.14.0
+
+# Experiment Tracking and MLOps Telemetry
+wandb>=0.15.0
+
+# Data Processing and Evaluation Metrics
+scikit-learn>=1.2.0
+pandas>=1.5.0
+numpy>=1.24.0
+
+# Environment and System Utilities
+kaggle>=1.5.13
